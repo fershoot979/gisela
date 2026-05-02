@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para ti mi vida 💌</title>
+  <meta
+    name="description"
+    content="Una carta de amor romántica inspirada en Lara Jean, diseñada para celular."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-blur bg-blur-1"></div>
+  <div class="bg-blur bg-blur-2"></div>
+  <div class="sparkles"></div>
+  <div id="hearts-container" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <section class="hero">
+      <span class="hero-badge">💖 Una carta solo para ti</span>
+      <h1 class="hero-title">Para ti, mi niña hermosa</h1>
+      <p class="hero-subtitle">
+        Esta es una cartita hecha con todo mi amor, para que la abras cuando quieras
+        y recuerdes lo muchísimo que te amo.
+      </p>
+    </section>
+
+    <section class="envelope-section">
+      <button
+        id="openLetterBtn"
+        class="envelope"
+        type="button"
+        aria-expanded="false"
+        aria-controls="letterCard"
+      >
+        <span class="envelope-top"></span>
+        <span class="envelope-heart">💖</span>
+        <span class="envelope-body">
+          <span class="envelope-label envelope-label-open">Ábreme</span>
+          <span class="envelope-label envelope-label-close">Ciérrame</span>
+        </span>
+      </button>
+      <p class="envelope-hint">Tócame para abrir la carta ✨</p>
+    </section>
+
+    <section id="letterCard" class="letter-card" aria-hidden="true">
+      <div class="letter-topline">
+        <span>🌸 Mi carta estilo Lara Jean 🌸</span>
+      </div>
+
+      <div class="letter-paper">
+        <div class="letter-deco letter-deco-1">💗</div>
+        <div class="letter-deco letter-deco-2">🌷</div>
+
+        <p class="letter-greeting">Mi amor,</p>
+
+        <p>
+          Si pudiera llenar una habitación entera con cartas, todas llevarían tu nombre.
+          Todas hablarían de tu sonrisa, de lo linda que eres, de lo mucho que alegras mi corazón
+          y de lo feliz que me hace tenerte en mi vida. Eres de esas personas que vuelven especial
+          hasta el momento más sencillo; no importa el lugar, importa que estés conmigo.
+        </p>
+
+        <p>
+          Me gustas en tus días felices, en tus días locos, cuando te ríes bonito y cuando solo necesitas
+          que alguien te abrace; siempre estaré ahí para ti, mi amor. Me gustas por la persona que eres,
+          por tu risa, por quien eres y por todo lo que eres.
+        </p>
+
+        <p>
+          Quise hacerte esta página para que la guardes en tu cel y la tengas siempre contigo, mi vida.
+          Una que puedas abrir una y otra vez cuando necesites recordar que aquí hay alguien
+          que te piensa con cariño, admiración y un amor enorme como el espacio.
+        </p>
+
+        <p>
+          A veces no encuentro las palabras correctas, pero sí tengo algo bien claro:
+          si me dieran a elegir entre todo el universo y tú, sin duda alguna,
+          <strong>te elegiría mil veces</strong>. En los días fáciles y en los días difíciles.
+          En los tristes, en las risas, y en todo lo que venga después.
+        </p>
+
+        <p>
+          Gracias por existir, por ser tú, por hacerme sentir tantas cosas bonitas.
+          Gracias por ser mi niña hermosa, por hacerme tan feliz, por amarme como soy.
+          Ojalá cada corazón que veas aquí te recuerde que tienes uno latiendo por ti muchoooooo.
+        </p>
+
+        <p class="letter-highlight">
+          Si alguna vez dudas de cuánto te amo, vuelve aquí.
+          Esta carta seguirá diciéndotelo por mí. 💞
+        </p>
+
+        <p class="letter-signoff">
+          Con todo mi amor,<br>
+          <span>Tu chiquillo que te adora 💗</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button id="musicBtn" class="action-btn" type="button">
+        🎵 Encender musiquita
+      </button>
+      <button id="surpriseBtn" class="action-btn action-btn-secondary" type="button">
+        ✨ Otra sorpresa
+      </button>
+    </section>
+
+    <section class="love-notes">
+      <article class="note-pill">💘 Mucho amor</article>
+      <article class="note-pill">🌷 Te amooooooo</article>
+      <article class="note-pill">💓 Hecho para ti</article>
+    </section>
+
+    <section id="surpriseBox" class="surprise-box" hidden>
+      <p>Mi lugar favorito siempre serás tú. 💕</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
